@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery - Flower Paradise</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #ffdde1, #ee9ca7);
+    }
+
+    header {
+      background: #ff4da6;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 30px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      background: #ff80bf;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 12px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 18px;
+    }
+    nav a:hover {
+      color: yellow;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      padding: 30px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: 0.3s ease-in-out;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.06);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.4);
+    }
+
+    footer {
+      background: #ff4da6;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 16px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+<header>🌸 Flower Paradise – Gallery 🌸</header>
+
+<nav>
+  <a href="home.html">Home</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="about1.html">About</a>
+  <a href="contact.html">Contact</a>
+  <a href="order now.html">Order Now</a>
+</nav>
+
+<section class="gallery">
+    <img src="https://images.pexels.com/photos/1601505/pexels-photo-1601505.jpeg?cs=srgb&dl=pexels-wendywei-1601505.jpg&fm=jpg">
+    <img src="https://m.media-amazon.com/images/I/91Ry0iU3TzL._AC_UF894,1000_QL80_.jpg">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpM_P7Ers03wx_tHb7YIAcGUKDCuwBmTUciee79cmex7gSkXb0B9wRlFuGcPNxWNQiRR4&usqp=CAU">
+    <img src="https://img1.wsimg.com/isteam/ip/1573c610-e5f7-4122-8fae-a08cd1a71276/096373fc-c726-4936-ac7e-b46d3dd8e050.jpg/:/cr=t:23.44%25,l:0%25,w:100%25,h:33.38%25/rs=w:600,h:300,cg=true">
+    <img src="https://tse3.mm.bing.net/th/id/OIP.khKkqBIVFiqMkHOTGhfbfwAAAA?w=445&h=593&rs=1&pid=ImgDetMain&o=7&rm=3">
+    <img src="https://cdn.pixabay.com/photo/2023/05/24/15/16/flowers-8015115_960_720.jpg">
+    <img src="https://imgmediagumlet.lbb.in/media/2019/10/5da7f6997ddcec2972e5d08d_1571288729688.jpg">
+    <img src="https://images.pexels.com/photos/6216317/pexels-photo-6216317.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1">
+</section>
+
+<footer>
+  🌸 Flower Paradise © 2025 | Beautiful Moments Deserve Beautiful Flowers 💖
+</footer>
+
+</body>
+</html>
